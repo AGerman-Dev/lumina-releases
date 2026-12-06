@@ -1,0 +1,31 @@
+{
+  "version": "0.15.9",
+  "notes": "Books with a single chapter can be looked up by verse alone. Obadiah, Philemon, 2 John, 3 John and Jude have only one chapter, so they are usually cited without it. Typing \"Jude 3\" or \"3 John 14\" used to open verse 1. It now opens the verse you typed.\n\n- A range works too: \"Jude 3-5\" puts up verses 3 to 5.\n- \"Jude 1\" still opens the whole book, and \"Jude 1:3\" works as it always did.\n- The Romanian names work the same way: \"Iuda 3\", \"3 Ioan 14\".\n\nLumina now checks for updates and downloads translations from the new home of its download site. Nothing changes on screen, and the old address keeps working for copies that have not updated yet.",
+  "pub_date": "2026-12-06T23:20:24Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa1UrUzl0UTE4aE1EMUxUZCsycDJ3aEFoTkJuSGZPekZ1Rm5ZUnFtZ3RhVHRPQ2Q3NXJDa2VxbHp3WlZNSG1jZzhQUjAzbFFLNm5ZejZsQUpYR3l4V3U4dXBQNTJRSFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5MDIzCWZpbGU6THVtaW5hLmFwcC50YXIuZ3oKWmMvTk8zS1UvUlFHRFhIckd2bzBVenRFY3ZKa0I4TDhtVm1jWjdFY1ZPckM5TmQzZjhicUgreTlGTFVQRHdSWktrYm4xbndpd2ZVTXcyNy9XRitqQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/AGerman-Dev/lumina-releases/main/Lumina_0.15.9_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa1UrUzl0UTE4aE1EMUxUZCsycDJ3aEFoTkJuSGZPekZ1Rm5ZUnFtZ3RhVHRPQ2Q3NXJDa2VxbHp3WlZNSG1jZzhQUjAzbFFLNm5ZejZsQUpYR3l4V3U4dXBQNTJRSFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5MDIzCWZpbGU6THVtaW5hLmFwcC50YXIuZ3oKWmMvTk8zS1UvUlFHRFhIckd2bzBVenRFY3ZKa0I4TDhtVm1jWjdFY1ZPckM5TmQzZjhicUgreTlGTFVQRHdSWktrYm4xbndpd2ZVTXcyNy9XRitqQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/AGerman-Dev/lumina-releases/main/Lumina_0.15.9_universal.app.tar.gz"
+    },
+    "darwin-universal": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa1UrUzl0UTE4aE1EMUxUZCsycDJ3aEFoTkJuSGZPekZ1Rm5ZUnFtZ3RhVHRPQ2Q3NXJDa2VxbHp3WlZNSG1jZzhQUjAzbFFLNm5ZejZsQUpYR3l4V3U4dXBQNTJRSFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5MDIzCWZpbGU6THVtaW5hLmFwcC50YXIuZ3oKWmMvTk8zS1UvUlFHRFhIckd2bzBVenRFY3ZKa0I4TDhtVm1jWjdFY1ZPckM5TmQzZjhicUgreTlGTFVQRHdSWktrYm4xbndpd2ZVTXcyNy9XRitqQXc9PQo=",
+      "url": "https://raw.githubusercontent.com/AGerman-Dev/lumina-releases/main/Lumina_0.15.9_universal.app.tar.gz"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa1UrUzl0UTE4aEgxajIrQnd1ajZRQjFNUGhySW5RSUdMc2RXVmNGc1BQL0krd3FCVXR6aUdlTU5wMmpNekhFMnNLVHo0bFk1SEdod1dEbGlFMkxUZGF6c1lESW5lTFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5MTcwCWZpbGU6THVtaW5hXzAuMTUuOV94NjQtc2V0dXAuZXhlCmFBdTFkaDVRdm5XUkpzMnR3Z2Z6bTVndGl3cnNncElKWlVZT2NPbTJuRTM0dk1oNkVaNUpDVW1JbUlzY2dZUm4yQTI4WlF3QWREL1NHZXRxdVNwQkJnPT0K",
+      "url": "https://raw.githubusercontent.com/AGerman-Dev/lumina-releases/main/Lumina_0.15.9_x64-setup.exe"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa1UrUzl0UTE4aEgxajIrQnd1ajZRQjFNUGhySW5RSUdMc2RXVmNGc1BQL0krd3FCVXR6aUdlTU5wMmpNekhFMnNLVHo0bFk1SEdod1dEbGlFMkxUZGF6c1lESW5lTFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5MTcwCWZpbGU6THVtaW5hXzAuMTUuOV94NjQtc2V0dXAuZXhlCmFBdTFkaDVRdm5XUkpzMnR3Z2Z6bTVndGl3cnNncElKWlVZT2NPbTJuRTM0dk1oNkVaNUpDVW1JbUlzY2dZUm4yQTI4WlF3QWREL1NHZXRxdVNwQkJnPT0K",
+      "url": "https://raw.githubusercontent.com/AGerman-Dev/lumina-releases/main/Lumina_0.15.9_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRa1UrUzl0UTE4aEUvNU4yNTZTcHprdGhaREwvdk1ubW9zUU9hUWpYbnB4VUxhdnFxUEVlZ0tjRXdpWXAzQlcxcy9qNVFDOERpc2wxd0hiUDBnbjZld04wazJWVml3bEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTk5MTcwCWZpbGU6THVtaW5hXzAuMTUuOV94NjRfZW4tVVMubXNpClZjQkhxaXROSFFabHVRcXlqWTYrOVU4SmFOdVNpRjZuYzU4M1BBS1NtYlZBZUZva1JnUWY3RHFUcFFLS29Fc2N4TFRlVUpNa3N0N3FmcU13MWJlL0NBPT0K",
+      "url": "https://raw.githubusercontent.com/AGerman-Dev/lumina-releases/main/Lumina_0.15.9_x64_en-US.msi"
+    }
+  }
+}
